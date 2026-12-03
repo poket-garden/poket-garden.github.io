@@ -28,3 +28,9 @@
 .adventure-row .shot,.game-shots .shot{width:100%;height:auto;aspect-ratio:auto;display:block}
 #play .shot{aspect-ratio:16/9;object-fit:contain}
 @media(max-width:800px){.adventure-row{grid-template-columns:minmax(0,1fr);gap:18px;padding:38px 0}.boss-picks button{font-size:12px}}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:stretch}
+.hero-actions .download,.hero-actions .tip-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:56px;padding:12px 17px;width:auto;max-width:none;box-sizing:border-box;margin:0;font-size:15px;font-weight:700;text-decoration:none;border-radius:7px}
+.hero-actions .tip-link{color:#473914;background:#ffdf91;border:1px solid #bf903f;box-shadow:0 3px #b4883c}
+.hero-actions .tip-link:hover{background:#ffd16b}
+#tip-state{font-size:12px;line-height:1.5;margin:14px 0 0;color:#586655}
+@media(max-width:600px){.hero-actions>*{flex:1 1 100%}}

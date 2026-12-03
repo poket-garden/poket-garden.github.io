@@ -1,5 +1,6 @@
 Object.assign(globalThis.GardenMessages, {
-  "개발자 GitHub": ["Developer on GitHub", "開発者のGitHub", "开发者的 GitHub"],
+  "개발자 후원하기": ["Support the developer", "開発者を応援", "支持开发者"],
+  "후원 준비 중 · 지금은 개발자 GitHub로 연결돼요.": ["Sponsorships are coming soon. For now, this opens the developer’s GitHub profile.", "スポンサー受付は準備中です。現在は開発者のGitHubが開きます。", "赞助功能筹备中，暂时跳转到开发者的 GitHub 主页。"],
   "메가레쿠쟈": [
     "Mega Rayquaza",
     "メガレックウザ",
