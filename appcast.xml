@@ -4,13 +4,13 @@
     <title>포켓가든 업데이트</title>
     <link>https://poket-garden.github.io/</link>
     <item>
-      <title>포켓가든 2.0.1</title>
-      <pubDate>Thu, 03 Dec 2026 07:20:27 +0000</pubDate>
-      <sparkle:version>13</sparkle:version>
-      <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+      <title>포켓가든 2.1.0</title>
+      <pubDate>Thu, 03 Dec 2026 11:50:25 +0000</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;포획 연출&lt;/h3&gt;&lt;p&gt;몬스터볼이 오른쪽에서 날아와 착지한 뒤 세 번 흔들려요. 포획에 성공하면 볼이 어두워지며 금색 별이 퍼져요.&lt;/p&gt;&lt;p&gt;일반 풀숲과 탐사, Mac 바탕화면에 같은 연출을 적용했어요.&lt;/p&gt;&lt;h3&gt;탐사와 모험 수첩&lt;/h3&gt;&lt;p&gt;탐사 풀숲에서 안내 문구를 줄이고, 풀잎이 흩날리다가 잠시 고요해진 뒤 포켓몬이 등장하도록 바꿨어요.&lt;/p&gt;&lt;p&gt;탐사 페이지의 기록과 안내 펼침 메뉴를 없앴어요. 탐사 경로와 기념품은 모험 수첩의 ‘함께한 순간’에서 출발일 순으로 확인할 수 있어요.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/poket-garden/poket-garden.github.io/releases/download/v2.0.1/PokeGarden-2.0.1-arm64.zip" length="575063152" type="application/octet-stream" sparkle:edSignature="0AfhrSGXWSfBoZrD/pHFaM9yhG/TXy7+x2Rixd/mMbZ4cBxVh0lbGUj8SzHoOgdoYkMf4XmL0eBP/BiYY1DJCA==" />
+      <description>&lt;h3&gt;데스크톱 펫&lt;/h3&gt;&lt;p&gt;메뉴 막대나 설정에서 데스크톱 펫을 켜 보세요. 정원 메인 포켓몬과 함께하거나 보유한 다른 포켓몬을 따로 고를 수 있어요.&lt;/p&gt;&lt;p&gt;펫에 마우스를 올리면 발밑에 도구 막대가 나타나요. 크기와 위치, 항상 위에 표시, 애니메이션을 조절할 수 있어요.&lt;/p&gt;&lt;p&gt;채팅을 누르면 도구 막대가 입력창으로 펼쳐져요. 메시지를 복사하고 ChatGPT 또는 Claude 앱을 열어요. 자동 입력이 되지 않으면 붙여넣고 직접 전송하세요.&lt;/p&gt;&lt;h3&gt;위클리 레이드&lt;/h3&gt;&lt;p&gt;낙석, 독 늪, 가시가 발동하기 전 1.3초 동안 빨간 원이 차올라요. 원이 가득 차기 전에 범위를 벗어나세요.&lt;/p&gt;&lt;p&gt;전투 중 장애물 이름을 없애고 피해량만 표시해요.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/poket-garden/poket-garden.github.io/releases/download/v2.1.0/PokeGarden-2.1.0-arm64.zip" length="575095691" type="application/octet-stream" sparkle:edSignature="HOUqv1Wd51Owm7jZfBBnYavF/ZZy5DrR8khEU/y/fKw1lNIaz23S0O4upM9JYo4NYehWi0pWZRE2RTHe2WNKBw==" />
     </item>
   </channel>
 </rss>
