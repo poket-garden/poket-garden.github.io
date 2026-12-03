@@ -4,13 +4,13 @@
     <title>포켓가든 업데이트</title>
     <link>https://poket-garden.github.io/</link>
     <item>
-      <title>포켓가든 2.0.0</title>
-      <pubDate>Thu, 03 Dec 2026 06:52:31 +0000</pubDate>
-      <sparkle:version>12</sparkle:version>
-      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+      <title>포켓가든 2.0.1</title>
+      <pubDate>Thu, 03 Dec 2026 07:20:27 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;위클리 레이드&lt;/h3&gt;&lt;p&gt;매주 바뀌는 경로에서 전투와 상점, 모닥불을 거쳐 보스에 도전하세요. 레이드에서 키운 레벨과 기술은 정원의 포켓몬에 영향을 주지 않아요.&lt;/p&gt;&lt;p&gt;탐사 지역 60곳과 연동된 지도에서 출현 타입과 장애물을 미리 확인할 수 있어요.&lt;/p&gt;&lt;p&gt;메가진화 56종과 거다이맥스 28종이 전용 전장에 등장해요. 보스 도감에서 기술과 회피 방법을 확인하세요.&lt;/p&gt;&lt;p&gt;포켓몬별 능력치를 반영하고 경험치, 기술 강화, 일반 몬스터와 보스의 체력을 조정했어요.&lt;/p&gt;&lt;p&gt;지역을 돌파할 때마다 진행 상황이 저장돼요. 새 도전 확인창과 상점, 휴식, 전투 결과 화면도 정리했어요.&lt;/p&gt;&lt;h3&gt;탐사와 미니게임&lt;/h3&gt;&lt;p&gt;탐사 지역에 출현하는 포켓몬을 동행시키면 색이 다른 포켓몬을 만날 확률이 한 마리당 0.2%p씩, 최대 0.4%p 올라가요.&lt;/p&gt;&lt;p&gt;미니게임과 레이드의 걷기 애니메이션을 교체하고 캐릭터 크기를 조정했어요.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/poket-garden/poket-garden.github.io/releases/download/v2.0.0/PokeGarden-2.0.0-arm64.zip" length="575058741" type="application/octet-stream" sparkle:edSignature="l39y7EfBBwrDnrIK+iJb/7jdpET3HGFot4iymWe1H563BwOF0UQ12AnrzPxIkUiOxJ+tmXjsJcY2+DidpA4qAw==" />
+      <description>&lt;h3&gt;포획 연출&lt;/h3&gt;&lt;p&gt;몬스터볼이 오른쪽에서 날아와 착지한 뒤 세 번 흔들려요. 포획에 성공하면 볼이 어두워지며 금색 별이 퍼져요.&lt;/p&gt;&lt;p&gt;일반 풀숲과 탐사, Mac 바탕화면에 같은 연출을 적용했어요.&lt;/p&gt;&lt;h3&gt;탐사와 모험 수첩&lt;/h3&gt;&lt;p&gt;탐사 풀숲에서 안내 문구를 줄이고, 풀잎이 흩날리다가 잠시 고요해진 뒤 포켓몬이 등장하도록 바꿨어요.&lt;/p&gt;&lt;p&gt;탐사 페이지의 기록과 안내 펼침 메뉴를 없앴어요. 탐사 경로와 기념품은 모험 수첩의 ‘함께한 순간’에서 출발일 순으로 확인할 수 있어요.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/poket-garden/poket-garden.github.io/releases/download/v2.0.1/PokeGarden-2.0.1-arm64.zip" length="575063152" type="application/octet-stream" sparkle:edSignature="0AfhrSGXWSfBoZrD/pHFaM9yhG/TXy7+x2Rixd/mMbZ4cBxVh0lbGUj8SzHoOgdoYkMf4XmL0eBP/BiYY1DJCA==" />
     </item>
   </channel>
 </rss>
