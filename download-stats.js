@@ -17,7 +17,8 @@ if (typeof document !== 'undefined') {
   refresh.disabled=true;status.textContent='다운로드 기록을 확인하고 있어요.';
   try {
    const baseline=await json('./download-baseline.json'),releases=[];
-   for(let page=1;;page++) {const batch=await json(`https://api.github.com/repos/JeonDoGyun/pocket-garden-release/releases?per_page=100&page=${page}`);releases.push(...batch);if(batch.length<100)break}
+   for (const repo of ['poket-garden/poket-garden.github.io', 'JeonDoGyun/pocket-garden-release'])
+    for(let page=1;;page++) {const batch=await json(`https://api.github.com/repos/${repo}/releases?per_page=100&page=${page}`);releases.push(...batch);if(batch.length<100)break}
    const result=summarize(releases,baseline),fmt=n=>n.toLocaleString('ko-KR');
    document.querySelector('#known').textContent=fmt(baseline.knownUsers)+'명';
    document.querySelector('#installs').textContent=fmt(result.installs)+'회';
