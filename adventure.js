@@ -1,4 +1,5 @@
 Object.assign(globalThis.GardenMessages, {
+  "개발자 GitHub": ["Developer on GitHub", "開発者のGitHub", "开发者的 GitHub"],
   "메가레쿠쟈": [
     "Mega Rayquaza",
     "メガレックウザ",
