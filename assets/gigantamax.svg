@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 450 250" shape-rendering="crispEdges">
+<defs>
+ <radialGradient id="court"><stop stop-color="#4c395f"/><stop offset=".78" stop-color="#382441"/><stop offset="1" stop-color="#190f30"/></radialGradient>
+ <pattern id="turf" width="36" height="36" patternUnits="userSpaceOnUse"><rect width="18" height="36" fill="#fff" opacity=".035"/><path d="M3 18h1m7-9h2m14 23h2" stroke="#ffa4ab" opacity=".2"/></pattern>
+ <pattern id="crowd" width="32" height="12" patternUnits="userSpaceOnUse">
+ <rect width="32" height="12" fill="#291630"/><path d="M1 1h4v3H1zM9 7h4v4H9zm11-6h3v3h-3zM27 6h3v4h-3z" fill="#c43c73"/>
+ <path fill="#fda079" d="M6 5h2v2H6zm8-3h4v2h-4zm9 6h2v3h-2z"/><path fill="#eee1ff" d="M0 7h3v2H0zm17 1h3v2h-3zM27 1h2v3h-2z"/></pattern>
+ <pattern id="lights" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="5" height="4" fill="#ffedf3"/></pattern>
+ <g id="stands"><path fill="url(#crowd)" d="M0 0H450V40H427L402 19H48L23 40H0Z"/>
+ <path d="M0 41H23L48 20H402L427 41H450" fill="none" stroke="#991544" stroke-width="7"/><path d="M0 41H23L48 20H402L427 41H450" fill="none" stroke="#ff7793" stroke-width="2"/>
+ <path fill="#511632" d="M173 0H277L265 25H185Z"/><path stroke="#f15177" fill="#77153d" d="M179 1H271L261 21H189Z"/>
+ <path fill="#ff92ae" d="M207 6l11 3 7-6 7 6 11-3-8 11h-20z"/><path fill="#fff2d8" d="M220 12l5-5 5 5-5 5z"/>
+ <path fill="url(#lights)" stroke="#ff708d" stroke-width="2" d="M53 5h36v11H53zM361 5h36v11h-36z"/></g>
+</defs>
+<rect width="450" height="250" fill="url(#court)"/><rect width="450" height="250" fill="url(#turf)"/>
+<g transform="translate(225 125)" stroke="#ff819c" fill="none" opacity=".43">
+ <rect x="-207" y="-94" width="414" height="188" rx="50" stroke-width="2"/><rect x="-202" y="-89" width="404" height="178" rx="45"/>
+ <path d="M-206 0H206M-94-94V94M94-94V94"/><circle r="69" stroke-width="3"/><circle r="63" stroke-dasharray="4 5"/>
+ <circle r="18" fill="#392342" stroke-width="5"/><circle r="11"/>
+ <path d="M-184-16l12 16-12 16m11-32 12 16-12 16M184-16 172 0l12 16m-11-32L161 0l12 16" stroke-width="3"/>
+</g>
+<use href="#stands"/><use href="#stands" transform="rotate(180 225 125)"/>
+</svg>

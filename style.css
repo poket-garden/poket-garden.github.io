@@ -4,3 +4,27 @@
 .moment-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:28px}.moment-grid .shot{aspect-ratio:16/10;object-fit:contain;background:#202b35}.moment-grid figcaption{text-align:left;padding-top:16px}.moment-grid figcaption strong{display:block;font-size:16px;color:var(--ink);font-weight:700}.moment-grid figcaption span{display:block;font-size:13px;margin-top:5px}.capture-note{font-size:11px;color:var(--muted);margin:22px 0 0}@media(max-width:800px){.moment-grid{grid-template-columns:1fr;gap:28px}.moment-grid figcaption strong{font-size:15px}}
 
 .preview-film{margin-top:28px;max-width:860px}.preview-film video{display:block;width:100%;aspect-ratio:16/9;background:#202b35;border-radius:8px}.game-shots{grid-template-columns:repeat(3,minmax(0,1fr))}.game-shots .shot{aspect-ratio:1.22;object-fit:cover;object-position:center}.game-shots figcaption strong{font-size:15px}#install-guide{width:min(92vw,560px);padding:32px}#install-guide h2{font-size:24px;padding-right:28px}#install-guide p{font-size:14px;color:var(--muted);margin-top:14px}#install-guide .guide-close{position:absolute;right:16px;top:12px;margin:0;font-size:20px}#install-guide details{margin:24px 0;font-size:14px}#install-guide .download{font-size:14px}.guide-retry:not([href]){display:none}@media(max-width:800px){.game-shots{grid-template-columns:1fr}.game-shots .shot{aspect-ratio:1.22}#install-guide{padding:24px}#install-guide h2{font-size:21px}}
+
+/* Weekly raid showcase */
+.hero .eyebrow{font-weight:800;letter-spacing:.15em;color:#587343}
+.raid-preview{background:#193932;border-radius:20px;padding:8px;box-shadow:0 7px #d8dec9;min-width:0}
+.arena{position:relative;display:grid;place-items:center;background:#252344 url(assets/mega.svg) center/cover;border-radius:14px;aspect-ratio:1.62;overflow:hidden;color:#fff}
+.arena.max{background-image:url(assets/gigantamax.svg)}
+.arena img{position:absolute;width:72%;height:72%;object-fit:contain;image-rendering:pixelated;filter:drop-shadow(0 6px 1px #15152677)}
+.arena span,.arena strong{position:absolute;text-shadow:0 2px 4px #151526,0 0 8px #151526}
+.arena span{top:6%;font-size:11px;letter-spacing:.2em;font-weight:800;color:#ffdb82}
+.arena strong{bottom:4%;font-size:clamp(14px,1.4vw,20px)}
+.boss-picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.boss-picks{gap:4px;margin-top:8px}
+.boss-picks button{background:transparent;color:#f6f3e6;cursor:pointer;font-size:13px;font-weight:700;border:none;padding:10px 3px;border-radius:10px;overflow-wrap:anywhere}
+.boss-picks button:hover{background:#335749}
+.boss-picks button[aria-pressed=true]{background:#ffd079;color:#203f35}
+.token-rewards{display:flex;gap:12px 24px;flex-wrap:wrap;margin:0 0 26px;font-size:13px;color:var(--muted)}
+.token-rewards b{display:block;color:var(--ink);font-size:19px}
+.hero .lead{margin-bottom:18px}
+.adventure-row{display:grid;grid-template-columns:1fr 1.28fr;gap:6%;border-top:1px solid var(--line);align-items:center;padding:64px 0}
+.adventure-row h2{margin:12px 0 20px;font-size:clamp(24px,2.5vw,34px);line-height:1.35}
+.adventure-row p:not(.eyebrow){color:#50665b;line-height:1.85}
+.adventure-row .shot,.game-shots .shot{width:100%;height:auto;aspect-ratio:auto;display:block}
+#play .shot{aspect-ratio:16/9;object-fit:contain}
+@media(max-width:800px){.adventure-row{grid-template-columns:minmax(0,1fr);gap:18px;padding:38px 0}.boss-picks button{font-size:12px}}

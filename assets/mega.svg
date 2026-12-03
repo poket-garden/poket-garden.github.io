@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 450 250" shape-rendering="crispEdges">
+<defs>
+ <radialGradient id="floor"><stop stop-color="#425b79"/><stop offset=".78" stop-color="#303956"/><stop offset="1" stop-color="#171733"/></radialGradient>
+ <linearGradient id="prism"><stop stop-color="#68b6ff"/><stop offset=".25" stop-color="#68f9cf"/><stop offset=".5" stop-color="#fff3a6"/><stop offset=".75" stop-color="#fe8cc5"/><stop offset="1" stop-color="#9d76ff"/></linearGradient>
+ <pattern id="tiles" width="48" height="32" patternUnits="userSpaceOnUse"><path d="M0 16 24 0 48 16 24 32Z" fill="none" stroke="#b9f5ff" opacity=".09"/><path d="M23 1h3v2h-3z" fill="#dadcff" opacity=".18"/></pattern>
+ <g id="gem"><path d="M-10 0-20-18-15-25-6-19 0-44 9-35 10-18 17-24 21-18 12 0Z" fill="#141733" stroke="#13142c" stroke-width="3"/>
+ <path fill="#5364cf" d="M-10 0-20-18-15-25-6-19 1 0ZM1 0 17-24 21-18 12 0Z"/>
+ <path fill="#85fffc" d="M-20-18-15-25-11-17ZM17-24 21-18 12-16ZM-8-31 0-44 9-35 1-26Z"/>
+ <path fill="#78c6ff" d="M-8-31 1-26 1 2-8-4Z"/><path fill="#9760e0" d="M1-26 9-35 7-5 1 2Z"/>
+ <path fill="#fff" d="M-8-31 0-44-3-32 1-26ZM1-26 3-27 2-8Z"/><path fill="#f699ea" d="M-15-25-6-19-8-9ZM17-24 12-16 6-12Z"/></g>
+ <g id="edge"><path fill="#202142" d="M0 0H450V10H408L392 20H325L310 9H140L125 20H58L42 10H0Z"/><path d="M0 11H42L58 21H125L140 10H310L325 21H392L408 11H450" fill="none" stroke="url(#prism)" stroke-width="2"/>
+ <use href="#gem" transform="translate(28 44)"/><use href="#gem" transform="translate(423 40) scale(.88)"/><use href="#gem" transform="translate(90 16) scale(.58)"/><use href="#gem" transform="translate(354 17) scale(.65)"/></g>
+</defs>
+<rect width="450" height="250" fill="url(#floor)"/><rect width="450" height="250" fill="url(#tiles)"/>
+<g fill="none" stroke="url(#prism)" opacity=".45" transform="translate(225 125)">
+ <path d="M-202 0-105-91H105L202 0 105 91H-105Z"/><circle r="102" stroke-width="2"/><circle r="97" stroke-dasharray="2 6"/><circle r="73"/><path d="M-73 0H73M0-73V73" opacity=".45"/>
+ <path d="M-21-42C43-16-44 14 21 42M21-42C-43-16 44 14-21 42" stroke-width="6"/></g>
+<use href="#edge"/><use href="#edge" transform="rotate(180 225 125)"/>
+<use href="#gem" transform="translate(12 143) scale(.8)"/><use href="#gem" transform="translate(437 143) scale(.8)"/>
+</svg>
