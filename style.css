@@ -98,3 +98,4 @@ details[open]>summary:after{content:"";transform:rotate(225deg);margin-bottom:-4
 .site-header .brand img{width:26px}
 html:lang(ja) body,html:lang(zh-Hans) body{word-break:normal;overflow-wrap:anywhere}
 }
+.adventure-row .shotbutton{aspect-ratio:682/361}.adventure-row .shotbutton .shot{aspect-ratio:682/361;object-fit:cover}.overview .shotbutton{aspect-ratio:1265/712}
