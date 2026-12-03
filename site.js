@@ -4,4 +4,4 @@ viewer.querySelector('button').addEventListener('click',()=>viewer.close());
 viewer.addEventListener('click',event=>{if(event.target===viewer)viewer.close()});
 
 const guide=document.querySelector('#install-guide');
-if(guide){const retry=guide.querySelector('.guide-retry');document.querySelectorAll('a.download[href*="/releases/download/"]').forEach(link=>link.addEventListener('click',()=>{retry.href=link.href;if(!guide.open)guide.showModal()}));guide.querySelector('.guide-close').addEventListener('click',()=>guide.close());guide.addEventListener('click',event=>{if(event.target===guide)guide.close()})}
+if(guide){const retry=guide.querySelector('.guide-retry');document.querySelectorAll('a.download[href*="/releases/download/"]').forEach(link=>link.addEventListener('click',()=>{retry.href=link.href;if(!guide.open){guide.showModal();guide.scrollTop=0}}));guide.querySelector('.guide-close').addEventListener('click',()=>guide.close());guide.addEventListener('click',event=>{if(event.target!==guide)return;const r=guide.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)guide.close()})}
