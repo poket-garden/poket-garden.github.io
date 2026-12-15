@@ -1,4 +1,54 @@
 Object.assign(globalThis.GardenMessages, {
+  "정원에서 시작하는 모험": [
+    "An adventure that starts in your garden",
+    "庭から始まる冒険",
+    "从花园出发，开启冒险"
+  ],
+  "정원에서 파이리를 키우고 탐사에서 색이 다른 피카츄를 잡는 시연 영상": [
+    "A garden tour, a Shiny Pikachu catch and Charmander’s evolution",
+    "庭の様子、探検での色違いのピカチュウとの出会い、ヒトカゲの進化",
+    "花园展示、探索时捕捉异色皮卡丘和小火龙进化的演示视频"
+  ],
+  "정원 · 탐사와 포획 · 파이리의 진화 (무음)": [
+    "Garden, expedition catch and Charmander’s evolution (no sound)",
+    "庭・探検での捕獲・ヒトカゲの進化（音声なし）",
+    "花园、探索捕捉与小火龙进化（无声）"
+  ],
+  "정원 화면 크게 보기": [
+    "Enlarge the garden view",
+    "庭の画面を拡大",
+    "放大花园画面"
+  ],
+  "파이리와 친구들이 있는 정원과 오늘의 토큰 보상": [
+    "Charmander and friends in the garden with today’s token rewards",
+    "ヒトカゲと仲間たちがいる庭と今日のトークン報酬",
+    "花园里的小火龙和伙伴们，以及今日的 token 奖励"
+  ],
+  "오늘 우리 친구는 얼마나 자랐을까요?": [
+    "How much did your partner grow today?",
+    "今日はどれだけ成長したかな？",
+    "今天，伙伴成长了多少？"
+  ],
+  "정원에서 레벨과 오늘 모은 포획권을 확인하세요.": [
+    "Check your partner’s level and today’s catch tickets in the garden.",
+    "庭でパートナーのレベルと今日の捕獲チケットを確認できます。",
+    "在花园里查看伙伴的等级和今天获得的捕捉券。"
+  ],
+  "파이리가 리자드로 진화한 모습": [
+    "Charmander after evolving into Charmeleon",
+    "リザードに進化したヒトカゲ",
+    "小火龙进化成火恐龙后的样子"
+  ],
+  "예시 데이터로 촬영했어요. 영상에서는 진화 시간을 줄였어요.": [
+    "Recorded with sample data. The evolution sequence is shortened.",
+    "サンプルデータで撮影し、動画では進化の演出を短縮しています。",
+    "使用示例数据录制，视频中的进化过程已缩短。"
+  ],
+  "탐사는 4시간 동안 이어져요. 그동안 39만 토큰을 쓸 때마다 기념품을 하나씩 모아요.": [
+    "Each expedition lasts four hours. Earn a souvenir for every 390,000 tokens you use along the way.",
+    "探検は4時間。探検中に39万トークン使うごとに、おみやげが1つ手に入ります。",
+    "每次探索持续 4 小时，期间每使用 39 万 token 即可获得一件纪念品。"
+  ],
   "개발자 후원하기": ["Support the developer", "開発者を応援", "支持开发者"],
   "GitHub에서 일회성 후원으로 열려요.": ["Opens GitHub with a one-time sponsorship selected.", "GitHubで「一回限り」が選択された状態で開きます。", "打开 GitHub 后默认选中一次性赞助。"],
   "메가레쿠쟈": [
@@ -56,11 +106,6 @@ Object.assign(globalThis.GardenMessages, {
     "仲間と巡る60のエリア",
     "和伙伴探索 60 个地区"
   ],
-  "탐사를 떠나고 평소처럼 작업하세요. 토큰이 쌓이면 친구들이 다음 구간으로 나아가요.": [
-    "Send your Pokémon out and get back to work. As you use tokens, they move on to the next leg of their journey.",
-    "探検に送り出したら、いつも通り作業を。トークンがたまると仲間が次の区間に進みます。",
-    "派伙伴出发后，照常工作就好。随着 token 累积，伙伴们会进入下一段旅程。"
-  ],
   "기념품 3종을 하나씩 써서 풀숲을 흔들어 보세요. 그 지역에 사는 포켓몬과 함께라면 색이 다른 친구를 만날 확률이 올라가요.": [
     "Spend one of each souvenir to check the tall grass. Bring a local Pokémon for better odds of finding a Shiny.",
     "3種類のおみやげを1つずつ使って草むらへ。その土地にすむポケモンと一緒なら、色違いに出会う確率がアップ。",
@@ -88,7 +133,9 @@ document.addEventListener('DOMContentLoaded', () => {
  for (const button of buttons) button.addEventListener('click', () => {
   for (const pick of buttons) pick.setAttribute('aria-pressed', String(pick === button));
   arena.classList.toggle('max', button.dataset.boss === '94-gigantamax');
-  arena.querySelector('img').src = 'assets/' + button.dataset.boss + '.webp';
+  const src = 'assets/' + button.dataset.boss;
+  arena.querySelector('source').srcset = src + '.webp';
+  arena.querySelector('img').src = src + '.png';
   arena.querySelector('strong').textContent = button.textContent;
  });
 });
