@@ -19,15 +19,15 @@ Object.assign(globalThis.GardenMessages, {
     "庭の画面を拡大",
     "放大花园画面"
   ],
-  "파이리와 친구들이 있는 정원과 오늘의 토큰 보상": [
-    "Charmander and friends in the garden with today’s token rewards",
-    "ヒトカゲと仲間たちがいる庭と今日のトークン報酬",
-    "花园里的小火龙和伙伴们，以及今日的 token 奖励"
+  "파이리와 포켓몬들이 있는 정원과 오늘의 토큰 보상": [
+    "Charmander and other Pokémon in the garden with today’s token rewards",
+    "ヒトカゲとポケモンたちがいる庭と今日のトークン報酬",
+    "花园里的小火龙和其他宝可梦，以及今日的 token 奖励"
   ],
-  "오늘 우리 친구는 얼마나 자랐을까요?": [
-    "How much did your partner grow today?",
-    "今日はどれだけ成長したかな？",
-    "今天，伙伴成长了多少？"
+  "오늘 우리 포켓몬은 얼마나 자랐을까요?": [
+    "How much did your Pokémon grow today?",
+    "今日はポケモンがどれだけ成長したかな？",
+    "今天，宝可梦成长了多少？"
   ],
   "정원에서 레벨과 오늘 모은 포획권을 확인하세요.": [
     "Check your partner’s level and today’s catch tickets in the garden.",
@@ -101,12 +101,12 @@ Object.assign(globalThis.GardenMessages, {
     "捕獲チケット1枚",
     "1 张捕捉券"
   ],
-  "친구와 떠나는 60곳의 탐사": [
-    "Explore 60 places together",
+  "동료와 떠나는 60곳의 탐사": [
+    "Explore 60 places with your companions",
     "仲間と巡る60のエリア",
-    "和伙伴探索 60 个地区"
+    "和同伴探索 60 个地区"
   ],
-  "기념품 3종을 하나씩 써서 풀숲을 흔들어 보세요. 그 지역에 사는 포켓몬과 함께라면 색이 다른 친구를 만날 확률이 올라가요.": [
+  "기념품 3종을 하나씩 써서 풀숲을 흔들어 보세요. 그 지역에 사는 포켓몬과 함께라면 색이 다른 포켓몬을 만날 확률이 올라가요.": [
     "Spend one of each souvenir to check the tall grass. Bring a local Pokémon for better odds of finding a Shiny.",
     "3種類のおみやげを1つずつ使って草むらへ。その土地にすむポケモンと一緒なら、色違いに出会う確率がアップ。",
     "消耗三种纪念品各一个，去草丛里看看。带上当地栖息的宝可梦，遇到异色宝可梦的概率更高。"
