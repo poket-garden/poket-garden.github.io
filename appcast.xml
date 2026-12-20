@@ -4,13 +4,13 @@
     <title>포켓가든 업데이트</title>
     <link>https://poket-garden.github.io/</link>
     <item>
-      <title>포켓가든 2.3.0</title>
-      <pubDate>Fri, 18 Dec 2026 07:07:36 +0000</pubDate>
-      <sparkle:version>16</sparkle:version>
-      <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
+      <title>포켓가든 2.3.1</title>
+      <pubDate>Sun, 20 Dec 2026 01:42:18 +0000</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>2.3.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;리전·특수 모습&lt;/h3&gt;&lt;p&gt;알로라·가라르·히스이·팔데아의 리전 폼 56종이 추가됐어요. 오리진폼·원시회귀·로토무 가전 모습 같은 특수 모습 41종도 함께 추가됐고, 모두 이로치 그림과 걷는 모습을 갖췄어요.&lt;/p&gt;&lt;p&gt;리전 폼은 다른 포켓몬과 같은 확률로 정원 풀숲과 랜덤 포켓몬 쿠폰에서 나와요. 각 지역 탐사에서도 만날 수 있어요.&lt;/p&gt;&lt;p&gt;리전 폼은 그 지역의 진화 경로대로 진화해요. 특수 모습은 도구, 시간대, 동행 탐사 같은 조건을 채우면 바꿀 수 있어요.&lt;/p&gt;&lt;p&gt;위클리 레이드 보스에 리전·특수 모습이 추가됐어요. 해당 모습이 사는 지역의 풍경에서 싸워요.&lt;/p&gt;&lt;h3&gt;도감&lt;/h3&gt;&lt;p&gt;특수 도감도 다른 도감처럼 카드로 보여주고 진행 막대를 달았어요. 전국 도감에도 진행 막대와 상태 필터가 생겼어요.&lt;/p&gt;&lt;p&gt;&amp;#x27;얻는 방법&amp;#x27;과 도움말은 누르면 작은 말풍선으로 떠요. 무엇을 눌러도 화면이 밀리지 않아요.&lt;/p&gt;&lt;h3&gt;탐사 앨범&lt;/h3&gt;&lt;p&gt;앨범의 포켓몬 6마리를 모두 등록하면 빛나는부적을 받아요. 부적 하나마다 이로치 확률이 탐사에서 0.05%p, 일반 풀숲에서 0.02%p 올라가요.&lt;/p&gt;&lt;p&gt;한 지역의 앨범을 모두 채우면 정원과 풍경 카드에 탐사 배지가 붙어요.&lt;/p&gt;&lt;h3&gt;홈 화면&lt;/h3&gt;&lt;p&gt;쌓인 포획권을 쓰는 &amp;#x27;포켓몬 잡기&amp;#x27; 버튼을 다시 넣었어요. 풀숲에 포켓몬이 기다리는 동안에는 버튼이 잠겨요.&lt;/p&gt;&lt;p&gt;이제 포켓몬을 &amp;#x27;친구&amp;#x27; 대신 포켓몬, 동료, 파트너로 불러요. &amp;#x27;친구 만나기&amp;#x27; 같던 버튼 이름도 &amp;#x27;포켓몬 잡기&amp;#x27;처럼 바꿨어요.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/poket-garden/poket-garden.github.io/releases/download/v2.3.0/PokeGarden-2.3.0-arm64.zip" length="576778479" type="application/octet-stream" sparkle:edSignature="E/odybiG1nsRt8AYN3gOnoyHv8jwT3BVlJoyjMO5hS8GDDqnqps9HijYIhu3kxACCuwtN+V0k92r97CmBMFyBw==" />
+      <description>&lt;h3&gt;풀숲과 포획권&lt;/h3&gt;&lt;p&gt;열지 않은 풀숲에서 ‘나중에 잡기’를 선택하거나 자정이 지나면 포획권 1장으로 돌아와요. 이미 만난 포켓몬은 기다리는 친구 목록에 남아요.&lt;/p&gt;&lt;p&gt;홈에는 바로 쓸 수 있는 포획권 수량이 표시돼요. 기존 대기 목록의 미확인 풀숲도 포획권으로 바뀌어요.&lt;/p&gt;&lt;p&gt;화면과 탐사에서 풀잎이 양옆으로 벌어지며 실루엣과 포켓몬의 색이 차례로 드러나요.&lt;/p&gt;&lt;h3&gt;위클리 레이드와 도감&lt;/h3&gt;&lt;p&gt;신규 보스 26종이 전투 중에 걷지 않고 미끄러지던 문제를 고쳤어요.&lt;/p&gt;&lt;p&gt;메가진화와 거다이맥스 보스는 유지하고, 특수와 리전 폼은 특수 탭으로 합쳐 전설·환상의 포켓몬만 등장하게 했어요.&lt;/p&gt;&lt;p&gt;보스 도감은 기술 아이콘과 이름만 간결하게 보여줘요. 특수 도감에서는 원시회귀를 메가진화와 함께 볼 수 있어요.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/poket-garden/poket-garden.github.io/releases/download/v2.3.1/PokeGarden-2.3.1-arm64.zip" length="577376359" type="application/octet-stream" sparkle:edSignature="+O/lgC5okTN1Sezs34dTPs4NuABfg5+G4XZD1op/32A0TJtO31tDFVcq+veJyEWh0izH6KwWdAJEvCTKrL/iDw==" />
     </item>
   </channel>
 </rss>
