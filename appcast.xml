@@ -4,13 +4,13 @@
     <title>포켓가든 업데이트</title>
     <link>https://poket-garden.github.io/</link>
     <item>
-      <title>포켓가든 2.3.1</title>
-      <pubDate>Sun, 20 Dec 2026 01:42:18 +0000</pubDate>
-      <sparkle:version>17</sparkle:version>
-      <sparkle:shortVersionString>2.3.1</sparkle:shortVersionString>
+      <title>포켓가든 2.3.2</title>
+      <pubDate>Mon, 21 Dec 2026 11:28:57 +0000</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>2.3.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;풀숲과 포획권&lt;/h3&gt;&lt;p&gt;열지 않은 풀숲에서 ‘나중에 잡기’를 선택하거나 자정이 지나면 포획권 1장으로 돌아와요. 이미 만난 포켓몬은 기다리는 친구 목록에 남아요.&lt;/p&gt;&lt;p&gt;홈에는 바로 쓸 수 있는 포획권 수량이 표시돼요. 기존 대기 목록의 미확인 풀숲도 포획권으로 바뀌어요.&lt;/p&gt;&lt;p&gt;화면과 탐사에서 풀잎이 양옆으로 벌어지며 실루엣과 포켓몬의 색이 차례로 드러나요.&lt;/p&gt;&lt;h3&gt;위클리 레이드와 도감&lt;/h3&gt;&lt;p&gt;신규 보스 26종이 전투 중에 걷지 않고 미끄러지던 문제를 고쳤어요.&lt;/p&gt;&lt;p&gt;메가진화와 거다이맥스 보스는 유지하고, 특수와 리전 폼은 특수 탭으로 합쳐 전설·환상의 포켓몬만 등장하게 했어요.&lt;/p&gt;&lt;p&gt;보스 도감은 기술 아이콘과 이름만 간결하게 보여줘요. 특수 도감에서는 원시회귀를 메가진화와 함께 볼 수 있어요.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/poket-garden/poket-garden.github.io/releases/download/v2.3.1/PokeGarden-2.3.1-arm64.zip" length="577376359" type="application/octet-stream" sparkle:edSignature="+O/lgC5okTN1Sezs34dTPs4NuABfg5+G4XZD1op/32A0TJtO31tDFVcq+veJyEWh0izH6KwWdAJEvCTKrL/iDw==" />
+      <description>&lt;h3&gt;정원 둘러보기&lt;/h3&gt;&lt;p&gt;처음 시작할 때의 안내를 새로 만들었어요. 홈에서 탐사 앨범, 미니게임, 교환소로 화면을 옮겨 가며 설명하는 곳을 직접 비춰 줘요.&lt;/p&gt;&lt;p&gt;나무열매와 교감, 오늘의 보상, 풀숲과 포획권, 탐사, 도감, 모험 수첩, 위클리 레이드를 차례로 알려줘요. 안내서에서 언제든 다시 볼 수 있어요.&lt;/p&gt;&lt;h3&gt;안내서와 설정&lt;/h3&gt;&lt;p&gt;정원 안내서와 설정, 크레딧을 왼쪽에서 주제를 골라 보는 화면으로 바꿨어요.&lt;/p&gt;&lt;p&gt;안내서에 포획권을 받는 방법과 ‘나중에 잡기’ 설명을 더하고, 연결·저장 문제 해결도 안내서에서 바로 볼 수 있게 했어요.&lt;/p&gt;&lt;p&gt;홈 아래의 ‘애니메이션 크레딧’이 ‘저작권 및 크레딧’으로 바뀌었어요.&lt;/p&gt;&lt;h3&gt;미니게임&lt;/h3&gt;&lt;p&gt;지뢰찾기에서 함께하는 포켓몬 그림의 빈 여백을 없애 더 또렷하게 보여요.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/poket-garden/poket-garden.github.io/releases/download/v2.3.2/PokeGarden-2.3.2-arm64.zip" length="577406273" type="application/octet-stream" sparkle:edSignature="AcbYexv3y2edgKAUhZwvYNTVQkzvCh4VP9lsiY/2YKPe2i78G1etGBSc/ms6PE9uxkK2ARLpWRJGmAlScvinBw==" />
     </item>
   </channel>
 </rss>
