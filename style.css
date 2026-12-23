@@ -136,3 +136,21 @@ html:lang(ja) body,html:lang(zh-Hans) body{word-break:normal;overflow-wrap:anywh
 html:has(.film-frame.expanded){overflow:hidden}
 
 html:lang(ja) body,html:lang(zh) body{word-break:normal;overflow-wrap:anywhere}
+.platforms{display:flex;flex-wrap:wrap;gap:12px}
+.download-panel .platforms{flex-direction:column;gap:10px}
+[data-os=windows] [data-platform=windows]{order:-1}
+span.download.pending{cursor:default;box-shadow:none;color:#e4ead9}
+span.download.pending:hover{background:#586c5d}
+span.download.pending:active{transform:none}
+.spec-links{margin-top:18px}
+.spec-links a{margin-left:0;margin-right:16px}
+.download-panel small a{text-underline-offset:3px}
+.specs table{width:100%;border-collapse:collapse;margin-top:26px;font-size:14px;table-layout:fixed}
+.specs th,.specs td{padding:15px 18px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.specs thead th{font-size:15px;border-bottom:2px solid var(--ink)}
+.specs thead th:first-child{width:22%}
+.specs tbody th{font-weight:400;color:var(--muted)}
+.specs td small{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.specs .pending-spec{vertical-align:middle;text-align:center;color:var(--muted);background:#edefdf;border-left:1px solid var(--line)}
+@media(max-width:600px){.specs th,.specs td{padding:12px 10px}.specs tbody th{width:26%}}
+@media(max-width:600px){.hero-actions .platforms .download{flex:1 1 100%}}
