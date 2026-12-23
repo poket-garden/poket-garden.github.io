@@ -4,13 +4,13 @@
     <title>포켓가든 업데이트</title>
     <link>https://poket-garden.github.io/</link>
     <item>
-      <title>포켓가든 2.3.2</title>
-      <pubDate>Mon, 21 Dec 2026 11:28:57 +0000</pubDate>
-      <sparkle:version>18</sparkle:version>
-      <sparkle:shortVersionString>2.3.2</sparkle:shortVersionString>
+      <title>포켓가든 2.4.0</title>
+      <pubDate>Wed, 23 Dec 2026 06:49:03 +0000</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>2.4.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;정원 둘러보기&lt;/h3&gt;&lt;p&gt;처음 시작할 때의 안내를 새로 만들었어요. 홈에서 탐사 앨범, 미니게임, 교환소로 화면을 옮겨 가며 설명하는 곳을 직접 비춰 줘요.&lt;/p&gt;&lt;p&gt;나무열매와 교감, 오늘의 보상, 풀숲과 포획권, 탐사, 도감, 모험 수첩, 위클리 레이드를 차례로 알려줘요. 안내서에서 언제든 다시 볼 수 있어요.&lt;/p&gt;&lt;h3&gt;안내서와 설정&lt;/h3&gt;&lt;p&gt;정원 안내서와 설정, 크레딧을 왼쪽에서 주제를 골라 보는 화면으로 바꿨어요.&lt;/p&gt;&lt;p&gt;안내서에 포획권을 받는 방법과 ‘나중에 잡기’ 설명을 더하고, 연결·저장 문제 해결도 안내서에서 바로 볼 수 있게 했어요.&lt;/p&gt;&lt;p&gt;홈 아래의 ‘애니메이션 크레딧’이 ‘저작권 및 크레딧’으로 바뀌었어요.&lt;/p&gt;&lt;h3&gt;미니게임&lt;/h3&gt;&lt;p&gt;지뢰찾기에서 함께하는 포켓몬 그림의 빈 여백을 없애 더 또렷하게 보여요.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/poket-garden/poket-garden.github.io/releases/download/v2.3.2/PokeGarden-2.3.2-arm64.zip" length="577406273" type="application/octet-stream" sparkle:edSignature="AcbYexv3y2edgKAUhZwvYNTVQkzvCh4VP9lsiY/2YKPe2i78G1etGBSc/ms6PE9uxkK2ARLpWRJGmAlScvinBw==" />
+      <description>&lt;h3&gt;위클리 레이드 보상&lt;/h3&gt;&lt;p&gt;보스를 쓰러뜨리면 보상 볼 4개를 받아요. 하나씩 열어 경험사탕, 포켓몬 무료 뽑기 티켓, 보스의 발밑 스킨을 확인하세요.&lt;/p&gt;&lt;p&gt;볼은 몬스터볼·슈퍼볼·하이퍼볼·마스터볼 네 등급이고, 로비의 ‘보상 안내’에서 등급별 확률과 보상을 볼 수 있어요.&lt;/p&gt;&lt;p&gt;이미 가진 스킨이 나오면 경험사탕 S 5개로 바꿔 드려요.&lt;/p&gt;&lt;h3&gt;별빛 정원 뽑기&lt;/h3&gt;&lt;p&gt;무료 뽑기 티켓으로 만나고 싶은 포켓몬 5마리를 고르면 그중 한 마리가 Lv. 1로 정원에 찾아와요.&lt;/p&gt;&lt;p&gt;일반 3마리 이상, 준전설 최대 2마리, 전설과 환상은 각각 최대 1마리까지 고를 수 있어요. 자주 쓰는 조합은 저장해 두세요.&lt;/p&gt;&lt;p&gt;티켓은 레이드 로비와 가방의 보상권 탭에서 쓸 수 있어요.&lt;/p&gt;&lt;h3&gt;발밑 스킨&lt;/h3&gt;&lt;p&gt;홈의 스킨 버튼에서 레이드로 얻은 발밑 효과를 골라 포켓몬에게 입힐 수 있어요. 포켓몬의 타입에 맞는 효과만 적용돼요.&lt;/p&gt;&lt;h3&gt;레이드 전투&lt;/h3&gt;&lt;p&gt;보스마다 고유한 공격 패턴이 생겼어요. 보스 도감에서 패턴을 미리 재생해 볼 수 있어요.&lt;/p&gt;&lt;p&gt;정예전을 없애고 전투마다 정해진 수의 포켓몬을 처치하면 지역을 돌파하도록 바꿨어요.&lt;/p&gt;&lt;h3&gt;도구&lt;/h3&gt;&lt;p&gt;60 XP를 주는 경험사탕 M이 추가됐어요. 미니게임과 야생 포켓몬의 성장 도구에서 20% 확률로 나와요.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/poket-garden/poket-garden.github.io/releases/download/v2.4.0/PokeGarden-2.4.0-arm64.zip" length="593952401" type="application/octet-stream" sparkle:edSignature="R6BaXNavp/Mpfo3/szuGGulIK+PAA9jpEVs20gD8+WGqMsbx6iY26kKx8U4roMFFUPtilSvtS5LmTBsSGxIiCg==" />
     </item>
   </channel>
 </rss>
