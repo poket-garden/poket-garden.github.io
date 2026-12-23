@@ -4,13 +4,13 @@
     <title>포켓가든 업데이트</title>
     <link>https://poket-garden.github.io/</link>
     <item>
-      <title>포켓가든 2.4.0</title>
-      <pubDate>Wed, 23 Dec 2026 06:49:03 +0000</pubDate>
-      <sparkle:version>19</sparkle:version>
-      <sparkle:shortVersionString>2.4.0</sparkle:shortVersionString>
+      <title>포켓가든 2.4.1</title>
+      <pubDate>Wed, 23 Dec 2026 07:18:54 +0000</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>2.4.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;위클리 레이드 보상&lt;/h3&gt;&lt;p&gt;보스를 쓰러뜨리면 보상 볼 4개를 받아요. 하나씩 열어 경험사탕, 포켓몬 무료 뽑기 티켓, 보스의 발밑 스킨을 확인하세요.&lt;/p&gt;&lt;p&gt;볼은 몬스터볼·슈퍼볼·하이퍼볼·마스터볼 네 등급이고, 로비의 ‘보상 안내’에서 등급별 확률과 보상을 볼 수 있어요.&lt;/p&gt;&lt;p&gt;이미 가진 스킨이 나오면 경험사탕 S 5개로 바꿔 드려요.&lt;/p&gt;&lt;h3&gt;별빛 정원 뽑기&lt;/h3&gt;&lt;p&gt;무료 뽑기 티켓으로 만나고 싶은 포켓몬 5마리를 고르면 그중 한 마리가 Lv. 1로 정원에 찾아와요.&lt;/p&gt;&lt;p&gt;일반 3마리 이상, 준전설 최대 2마리, 전설과 환상은 각각 최대 1마리까지 고를 수 있어요. 자주 쓰는 조합은 저장해 두세요.&lt;/p&gt;&lt;p&gt;티켓은 레이드 로비와 가방의 보상권 탭에서 쓸 수 있어요.&lt;/p&gt;&lt;h3&gt;발밑 스킨&lt;/h3&gt;&lt;p&gt;홈의 스킨 버튼에서 레이드로 얻은 발밑 효과를 골라 포켓몬에게 입힐 수 있어요. 포켓몬의 타입에 맞는 효과만 적용돼요.&lt;/p&gt;&lt;h3&gt;레이드 전투&lt;/h3&gt;&lt;p&gt;보스마다 고유한 공격 패턴이 생겼어요. 보스 도감에서 패턴을 미리 재생해 볼 수 있어요.&lt;/p&gt;&lt;p&gt;정예전을 없애고 전투마다 정해진 수의 포켓몬을 처치하면 지역을 돌파하도록 바꿨어요.&lt;/p&gt;&lt;h3&gt;도구&lt;/h3&gt;&lt;p&gt;60 XP를 주는 경험사탕 M이 추가됐어요. 미니게임과 야생 포켓몬의 성장 도구에서 20% 확률로 나와요.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/poket-garden/poket-garden.github.io/releases/download/v2.4.0/PokeGarden-2.4.0-arm64.zip" length="593952401" type="application/octet-stream" sparkle:edSignature="R6BaXNavp/Mpfo3/szuGGulIK+PAA9jpEVs20gD8+WGqMsbx6iY26kKx8U4roMFFUPtilSvtS5LmTBsSGxIiCg==" />
+      <description>&lt;h3&gt;앱 용량&lt;/h3&gt;&lt;p&gt;설치된 앱 크기가 약 756MB에서 445MB로 줄었어요.&lt;/p&gt;&lt;p&gt;배경음악 일부와 포켓몬 울음소리, 탐험 정원 배경을 더 작은 형식으로 바꿨어요. 게임 내용은 그대로예요.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/poket-garden/poket-garden.github.io/releases/download/v2.4.1/PokeGarden-2.4.1-arm64.zip" length="362280268" type="application/octet-stream" sparkle:edSignature="xVguiPVCOQLDbRQC0AhW68m05Hhp+DbsFmwNMWsF2R/JQK0LINVyORdhrTTrF5i9wXf7cl0UsqK/zEsxp+NhCw==" />
     </item>
   </channel>
 </rss>
