@@ -1,12 +1,12 @@
 {
-  "version": "2.5.2",
+  "version": "2.5.3",
   "date": "2026-12-30",
   "repository": "poket-garden/poket-garden.github.io",
-  "tag": "v2.5.2",
-  "asset": "PokeGarden-2.5.2-arm64.dmg",
+  "tag": "v2.5.3",
+  "asset": "PokeGarden-2.5.3-arm64.dmg",
   "minimumMacOS": "13",
   "architecture": "Apple Silicon",
   "downloadReady": true,
-  "sizeBytes": 619480721,
-  "downloadURL": "https://github.com/poket-garden/poket-garden.github.io/releases/download/v2.5.2/PokeGarden-2.5.2-arm64.dmg"
+  "sizeBytes": 621627025,
+  "downloadURL": "https://github.com/poket-garden/poket-garden.github.io/releases/download/v2.5.3/PokeGarden-2.5.3-arm64.dmg"
 }
