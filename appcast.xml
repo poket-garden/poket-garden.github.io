@@ -4,13 +4,13 @@
     <title>포켓가든 업데이트</title>
     <link>https://poket-garden.github.io/</link>
     <item>
-      <title>포켓가든 2.5.1</title>
-      <pubDate>Wed, 30 Dec 2026 04:38:13 +0000</pubDate>
-      <sparkle:version>22</sparkle:version>
-      <sparkle:shortVersionString>2.5.1</sparkle:shortVersionString>
+      <title>포켓가든 2.5.2</title>
+      <pubDate>Wed, 30 Dec 2026 05:26:25 +0000</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>2.5.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;위클리 레이드&lt;/h3&gt;&lt;p&gt;레이드에 처음 들어가면 보상과 보스전을 알려주는 가이드가 열려요. 로비의 ‘가이드’ 버튼과 정원 안내서의 ‘위클리 레이드’에서 다시 볼 수 있어요.&lt;/p&gt;&lt;p&gt;경로와 선택지를 방향키나 WASD로 고르고 Enter로 정할 수 있어요. 레벨이 오르면 1, 2, 3으로 기술을 바로 골라요.&lt;/p&gt;&lt;p&gt;레이드 설정에서 내 공격 이펙트를 최대 90%까지 투명하게 할 수 있어요. 로비와 일시정지 화면에서 열 수 있고, 보스의 공격은 항상 선명하게 보여요.&lt;/p&gt;&lt;p&gt;보스의 전용기를 모두 피했을 때 생기던 빈틈과 1.5배 피해를 없앴어요.&lt;/p&gt;&lt;p&gt;변신 재료까지 남은 승리를 보여주는 칸을 잘 보이는 노란색으로 바꿨어요.&lt;/p&gt;&lt;h3&gt;티켓과 보상권&lt;/h3&gt;&lt;p&gt;가방의 보상권 탭을 레이드 티켓과 쿠폰 보상권으로 나눴어요. 가진 보상권이 없을 때는 쿠폰으로 받을 수 있는 보상권 6종을 보여줘요.&lt;/p&gt;&lt;p&gt;레이드에서 받는 포켓몬 무료 뽑기 티켓의 아이콘을 새로 그렸어요. 티켓은 하이퍼볼에서 나와요.&lt;/p&gt;&lt;p&gt;티켓이 없어도 만나고 싶은 포켓몬 5마리를 미리 골라 둘 수 있어요.&lt;/p&gt;&lt;h3&gt;포켓몬의 모습&lt;/h3&gt;&lt;p&gt;메가진화와 거다이맥스, 지역마다 다른 모습 등 234가지 모습이 저마다의 울음소리를 내요.&lt;/p&gt;&lt;p&gt;알로라 나옹처럼 모습이 다른 포켓몬이 탐사 앨범과 모험 수첩, 진화 장면에서 기본 모습으로 나오던 문제를 고쳤어요.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/poket-garden/poket-garden.github.io/releases/download/v2.5.1/PokeGarden-2.5.1-arm64.zip" length="588334623" type="application/octet-stream" sparkle:edSignature="I/QRXDaIfyHbdm/aFUTebllS3Y4J5Bc7ADZQDi4E29vkw3taAzsfux2xZ8yssfVobzcNhvdVTvrvfoNJD7W6Bw==" />
+      <description>&lt;h3&gt;홈 정원&lt;/h3&gt;&lt;p&gt;파티 포켓몬들이 정원을 자유롭게 돌아다니는 ‘산책’ 모드를 추가했어요. 정원 왼쪽 위 버튼으로 ‘정지’와 ‘산책’ 중에 고를 수 있어요.&lt;/p&gt;&lt;p&gt;산책할 때는 메가진화, 거다이맥스, 리전폼, 이로치도 그 모습대로 걸어요. 발밑 스킨은 장착한 포켓몬 모두에게 보여요.&lt;/p&gt;&lt;p&gt;산책하는 포켓몬에 마우스를 올리면 걸음을 멈추고 이쪽을 봐요. 메인 파트너를 누르면 울음소리를 듣고, 동료를 누르면 메인 파트너로 바꿀 수 있어요.&lt;/p&gt;&lt;h3&gt;포켓몬&lt;/h3&gt;&lt;p&gt;이로치 가면 오거폰 3종에 새 색을 입혔어요. 우물의가면은 보라색, 화덕의가면은 검은색과 금색, 주춧돌의가면은 사암색이에요.&lt;/p&gt;&lt;p&gt;이로치 메가픽시가 걸을 때도 이로치 색으로 보여요.&lt;/p&gt;&lt;h3&gt;미니게임&lt;/h3&gt;&lt;p&gt;리전폼이나 변신한 포켓몬이 미니게임에서 기본 모습으로 걷던 문제를 고쳤어요.&lt;/p&gt;&lt;p&gt;리전폼이나 변신한 파트너로 풀숲 지뢰찾기를 열면 게임이 멈출 수 있던 문제를 고쳤어요.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/poket-garden/poket-garden.github.io/releases/download/v2.5.2/PokeGarden-2.5.2-arm64.zip" length="586534572" type="application/octet-stream" sparkle:edSignature="qZ1SR9RiGdk+HiCpEhUCkHVlupnAKSpZhf61rlyt0P61udxUEPnh09iCmCnHIy7GugYlKN3fy6sPS02j1tyICQ==" />
     </item>
   </channel>
 </rss>
