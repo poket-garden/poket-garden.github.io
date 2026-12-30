@@ -4,13 +4,13 @@
     <title>포켓가든 업데이트</title>
     <link>https://poket-garden.github.io/</link>
     <item>
-      <title>포켓가든 2.5.0</title>
-      <pubDate>Wed, 30 Dec 2026 01:53:27 +0000</pubDate>
-      <sparkle:version>21</sparkle:version>
-      <sparkle:shortVersionString>2.5.0</sparkle:shortVersionString>
+      <title>포켓가든 2.5.1</title>
+      <pubDate>Wed, 30 Dec 2026 04:38:13 +0000</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>2.5.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;위클리 레이드&lt;/h3&gt;&lt;p&gt;한 주에 노말·하드·익스트림 보스가 한 마리씩 등장해요. 갈림길 지도에서 여러 보스를 이어서 노리고, 이번 주 안에는 몇 번이든 다시 도전할 수 있어요.&lt;/p&gt;&lt;p&gt;이번 주 첫 승에는 난이도에 따라 보상 볼을 4~6개, 다시 이기면 3개 받아요. 익스트림 보스의 첫 승에는 하이퍼볼 이상이 1개 이상 나와요.&lt;/p&gt;&lt;p&gt;로비에서 보스마다 남은 보상과 이긴 횟수를 볼 수 있어요. ‘상성 보기’를 누르면 어떤 타입의 공격이 잘 통하는지 알려줘요.&lt;/p&gt;&lt;h3&gt;보스전&lt;/h3&gt;&lt;p&gt;보스의 체력이 줄면 전투장이 한 번 정리되고 공격이 더 거세져요.&lt;/p&gt;&lt;p&gt;보스의 전용기를 모두 피하면 2초 동안 빈틈이 생겨요. 이때는 피해가 1.5배로 들어가요.&lt;/p&gt;&lt;p&gt;보스가 전용기 사이에 타입에 맞는 보조기를 써요. 회전 탄막, 분열탄, 반사탄, 안팎 교대, 순서 폭발, 유도탄 6종이고 보스 도감에서 미리 볼 수 있어요.&lt;/p&gt;&lt;h3&gt;새 보스와 모습&lt;/h3&gt;&lt;p&gt;레이드 보스가 110종에서 163종으로 늘었어요. 로비와 보스 도감에서 보스가 움직이는 모습을 볼 수 있어요.&lt;/p&gt;&lt;p&gt;토네로스와 볼트로스의 영물폼, 케르디오 각오의 모습, 네크로즈마의 세 모습, 버드렉스의 두 모습, 무한다이맥스 무한다이노, 테라파고스의 두 모습, 거다이맥스 우라오스 연격의 태세가 추가됐어요.&lt;/p&gt;&lt;h3&gt;변신 재료&lt;/h3&gt;&lt;p&gt;전설·환상의 포켓몬과 플라엣테의 변신 재료는 위클리 레이드에서 해당 보스를 이기고 얻어요. 하드 보스는 1번, 익스트림 보스는 3번 이긴 때부터 하이퍼볼과 마스터볼에서 나오고, 5번째 승리에는 꼭 나와요.&lt;/p&gt;&lt;p&gt;이미 해금한 모습과 가지고 있던 도구는 그대로 쓸 수 있어요.&lt;/p&gt;&lt;h3&gt;발밑 스킨&lt;/h3&gt;&lt;p&gt;새 보스의 스킨 53종이 추가됐고, 기존 스킨도 두 배 더 선명하게 다시 그렸어요.&lt;/p&gt;&lt;p&gt;연말 한정 스킨 ‘Farewell 2026’을 쿠폰으로 받을 수 있어요. 2027년 1월 31일까지 등록하면 계속 쓸 수 있고, 타입과 상관없이 모든 포켓몬에게 입힐 수 있어요.&lt;/p&gt;&lt;h3&gt;그림&lt;/h3&gt;&lt;p&gt;포켓몬이 걷는 모습을 새 도트 그림으로 바꿨어요. 걷는 그림이 없던 메가진화와 거다이맥스 모습도 채웠어요.&lt;/p&gt;&lt;p&gt;메가스톤과 변신 재료 아이콘을 같은 도트 크기로 맞췄어요.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/poket-garden/poket-garden.github.io/releases/download/v2.5.0/PokeGarden-2.5.0-arm64.zip" length="585288954" type="application/octet-stream" sparkle:edSignature="RtK6vMfcijFslZdc/jbDCj8EBPDV0DJTmWdiaZrluxaPZvcHAIVAA44O+Txag7fjani7ApYe3KzfBrfT0QY6Bw==" />
+      <description>&lt;h3&gt;위클리 레이드&lt;/h3&gt;&lt;p&gt;레이드에 처음 들어가면 보상과 보스전을 알려주는 가이드가 열려요. 로비의 ‘가이드’ 버튼과 정원 안내서의 ‘위클리 레이드’에서 다시 볼 수 있어요.&lt;/p&gt;&lt;p&gt;경로와 선택지를 방향키나 WASD로 고르고 Enter로 정할 수 있어요. 레벨이 오르면 1, 2, 3으로 기술을 바로 골라요.&lt;/p&gt;&lt;p&gt;레이드 설정에서 내 공격 이펙트를 최대 90%까지 투명하게 할 수 있어요. 로비와 일시정지 화면에서 열 수 있고, 보스의 공격은 항상 선명하게 보여요.&lt;/p&gt;&lt;p&gt;보스의 전용기를 모두 피했을 때 생기던 빈틈과 1.5배 피해를 없앴어요.&lt;/p&gt;&lt;p&gt;변신 재료까지 남은 승리를 보여주는 칸을 잘 보이는 노란색으로 바꿨어요.&lt;/p&gt;&lt;h3&gt;티켓과 보상권&lt;/h3&gt;&lt;p&gt;가방의 보상권 탭을 레이드 티켓과 쿠폰 보상권으로 나눴어요. 가진 보상권이 없을 때는 쿠폰으로 받을 수 있는 보상권 6종을 보여줘요.&lt;/p&gt;&lt;p&gt;레이드에서 받는 포켓몬 무료 뽑기 티켓의 아이콘을 새로 그렸어요. 티켓은 하이퍼볼에서 나와요.&lt;/p&gt;&lt;p&gt;티켓이 없어도 만나고 싶은 포켓몬 5마리를 미리 골라 둘 수 있어요.&lt;/p&gt;&lt;h3&gt;포켓몬의 모습&lt;/h3&gt;&lt;p&gt;메가진화와 거다이맥스, 지역마다 다른 모습 등 234가지 모습이 저마다의 울음소리를 내요.&lt;/p&gt;&lt;p&gt;알로라 나옹처럼 모습이 다른 포켓몬이 탐사 앨범과 모험 수첩, 진화 장면에서 기본 모습으로 나오던 문제를 고쳤어요.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/poket-garden/poket-garden.github.io/releases/download/v2.5.1/PokeGarden-2.5.1-arm64.zip" length="588334623" type="application/octet-stream" sparkle:edSignature="I/QRXDaIfyHbdm/aFUTebllS3Y4J5Bc7ADZQDi4E29vkw3taAzsfux2xZ8yssfVobzcNhvdVTvrvfoNJD7W6Bw==" />
     </item>
   </channel>
 </rss>
