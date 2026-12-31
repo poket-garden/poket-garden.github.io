@@ -44,10 +44,10 @@ Object.assign(globalThis.GardenMessages, {
     "サンプルデータで撮影し、動画では進化の演出を短縮しています。",
     "使用示例数据录制，视频中的进化过程已缩短。"
   ],
-  "탐사는 4시간 동안 이어져요. 그동안 39만 토큰을 쓸 때마다 기념품을 하나씩 모아요.": [
-    "Each expedition lasts four hours. Earn a souvenir for every 390,000 tokens you use along the way.",
-    "探検は4時間。探検中に39万トークン使うごとに、おみやげが1つ手に入ります。",
-    "每次探索持续 4 小时，期间每使用 39 万 token 即可获得一件纪念品。"
+  "탐사는 4시간 동안 이어져요. 그동안 25만 토큰을 쓸 때마다 기념품을 하나씩 모아요.": [
+    "Each expedition lasts four hours. Earn a souvenir for every 250,000 tokens you use along the way.",
+    "探検は4時間。探検中に25万トークン使うごとに、おみやげが1つ手に入ります。",
+    "每次探索持续 4 小时，期间每使用 25 万 token 即可获得一件纪念品。"
   ],
   "개발자 후원하기": ["Support the developer", "開発者を応援", "支持开发者"],
   "GitHub에서 일회성 후원으로 열려요.": ["Opens GitHub with a one-time sponsorship selected.", "GitHubで「一回限り」が選択された状態で開きます。", "打开 GitHub 后默认选中一次性赞助。"],

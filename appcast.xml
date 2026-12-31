@@ -4,13 +4,13 @@
     <title>포켓가든 업데이트</title>
     <link>https://poket-garden.github.io/</link>
     <item>
-      <title>포켓가든 2.5.4</title>
-      <pubDate>Thu, 31 Dec 2026 01:32:18 +0000</pubDate>
-      <sparkle:version>25</sparkle:version>
-      <sparkle:shortVersionString>2.5.4</sparkle:shortVersionString>
+      <title>포켓가든 2.5.5</title>
+      <pubDate>Thu, 31 Dec 2026 03:44:52 +0000</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>2.5.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;위클리 레이드&lt;/h3&gt;&lt;p&gt;레이드에 전투 음악이 나와요. 메가 보스로 가는 길은 6세대, 거다이맥스는 8세대, 나머지 보스는 그 보스가 나온 세대의 전투 음악이에요. 보스전에서는 또 다른 음악으로 바뀌어요.&lt;/p&gt;&lt;p&gt;레이드에서 나오면 정원에서 듣던 음악이 이어서 나와요. 레이드 중에도 오른쪽 위 음표 버튼으로 음악을 끄고 켤 수 있어요.&lt;/p&gt;&lt;p&gt;변경권으로 포켓몬을 바꾸면 기술이 새 포켓몬의 타입에 맞게 바뀌어요. 기술 레벨과 각성, 강화는 그대로 이어져요.&lt;/p&gt;&lt;p&gt;변경권으로 바꾼 포켓몬은 체력이 가득 찬 채로 시작해요.&lt;/p&gt;&lt;h3&gt;배경음악&lt;/h3&gt;&lt;p&gt;6~9세대 전투 음악 14곡을 추가했어요. 정원의 음악 목록에서도 고를 수 있어요.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/poket-garden/poket-garden.github.io/releases/download/v2.5.4/PokeGarden-2.5.4-arm64.zip" length="613847712" type="application/octet-stream" sparkle:edSignature="NAHMrgOPffRYygFdw3zIVW+sjPz13QkPaUVAErhi28G62Ku+6116bSwxaC2xRW1HmzmRXlllb8PNqeo7Jf4LDQ==" />
+      <description>&lt;h3&gt;탐사&lt;/h3&gt;&lt;p&gt;탐사 기념품을 더 쉽게 모을 수 있어요. 기념품 1개를 받는 데 필요한 토큰이 390,000개에서 250,000개로 줄었어요.&lt;/p&gt;&lt;p&gt;진행 중인 탐사와 이전 탐사에서 이월된 토큰에도 새 기준이 적용돼요.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/poket-garden/poket-garden.github.io/releases/download/v2.5.5/PokeGarden-2.5.5-arm64.zip" length="613847762" type="application/octet-stream" sparkle:edSignature="0B8ACN8JXh9j7wGDNm1iprhGv7uwqUth7+AzL7I7Ss4QQlRzPVCra/yhQZQK1TtxIF71ZokodT+ilj+ug1AoBg==" />
     </item>
   </channel>
 </rss>
